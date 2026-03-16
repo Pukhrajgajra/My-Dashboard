@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ALY6070 Dashboard</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Segoe UI', sans-serif; background: #f4f6fb; min-height: 100vh; display: flex; flex-direction: column; }
+    header { background: #1a1a2e; color: white; padding: 18px 32px; display: flex; align-items: center; gap: 12px; box-shadow: 0 2px 8px rgba(0,0,0,0.2); }
+    header .logo { width: 36px; height: 36px; background: #f2c811; border-radius: 6px; display: flex; align-items: center; justify-content: center; font-weight: bold; color: #1a1a2e; font-size: 18px; }
+    header h1 { font-size: 1.3rem; font-weight: 600; }
+    .notice { background: #fff8e1; border-left: 4px solid #f2c811; padding: 10px 24px; font-size: 0.85rem; color: #555; }
+    .notice strong { color: #333; }
+    .dashboard-wrapper { flex: 1; padding: 24px 32px; display: flex; flex-direction: column; }
+    .iframe-container { flex: 1; background: white; border-radius: 12px; box-shadow: 0 2px 16px rgba(0,0,0,0.08); overflow: hidden; min-height: 600px; }
+    iframe { width: 100%; height: 100%; min-height: 600px; border: none; display: block; }
+    footer { text-align: center; padding: 12px; font-size: 0.78rem; color: #aaa; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">&#9783;</div>
+    <h1>ALY6070 Dashboard</h1>
+  </header>
+  <div class="notice">
+    <strong>Note:</strong> This dashboard requires a Microsoft organizational account to view. Please sign in when prompted.
+  </div>
+  <div class="dashboard-wrapper">
+    <div class="iframe-container">
+      <iframe
+        title="ALY6070_1"
+        src="https://app.powerbi.com/reportEmbed?reportId=e5cf4112-2300-45cc-b4f6-361be260de46&autoAuth=true&ctid=a8eec281-aaa3-4dae-ac9b-9a398b9215e7"
+        allowFullScreen="true">
+      </iframe>
+    </div>
+  </div>
+  <footer>Powered by Microsoft Power BI</footer>
+</body>
+</html>
